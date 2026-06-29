@@ -1,38 +1,68 @@
 # 📋 PASTE - Code & Notes Saver
 
-A React app to save, manage, and share code snippets and notes effortlessly. Built with React 19, Redux Toolkit, Tailwind CSS v4, and Vite 8.
+A modern and responsive web application to create, save, edit, search, and manage code snippets or notes with a clean user interface. Built using **React**, **Redux Toolkit**, **Tailwind CSS**, and **Vite**.
+
+---
+
+## 🌐 Live Demo
+
+🔗 https://paste-code-notes-saver.vercel.app/
+
 
 ## ✨ Features
 
-- **Create & Edit** — Write notes or code snippets with a clean editor
-- **Dark / Light Mode** — Toggle themes with persistent preference
-- **Search** — Filter pastes by title instantly
-- **Copy & Share** — Copy content or shareable link to clipboard
-- **Persistent Storage** — All pastes saved in browser localStorage
-- **Responsive** — Works on desktop and mobile
+- 📝 Create and edit code snippets & notes
+- 🔍 Instant search by title
+- 📋 Copy paste content to clipboard
+- 🔗 Share paste links
+- 🌙 Dark / Light mode
+- 💾 Local Storage persistence
+- 📱 Fully responsive design
+- ⚡ Fast performance with Vite
 
-## 🚀 Getting Started
+---
 
-### Prerequisites
-- Node.js 18+
+## 🛠️ Tech Stack
 
-### Install & Run
+| Technology | Usage |
+|------------|-------|
+| React 19 | Frontend |
+| Redux Toolkit | State Management |
+| React Router v7 | Routing |
+| Tailwind CSS v4 | Styling |
+| Vite | Build Tool |
+| React Hot Toast | Notifications |
+
+---
+
+## 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Dev-Jaiswal06/PASTE-Code-Notes-Saver.git
+```
+
+Go into the project folder
+
+```bash
+cd PASTE-Code-Notes-Saver
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Start development server
+
+```bash
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-### Build for Production
-
-```bash
-npm run build
-npm run preview
-```
-
-## 🗂️ Project Structure
+## 📂 Project Structure
 
 ```
 src/
@@ -49,17 +79,28 @@ src/
 └── index.css           — Tailwind + CSS variables (light/dark)
 ```
 
-## 🧰 Tech Stack
+---
 
-| Tool | Purpose |
-|------|---------|
-| React 19 | UI Framework |
-| Redux Toolkit | State Management |
-| React Router v7 | Client-side Routing |
-| Tailwind CSS v4 | Styling |
-| Vite 8 | Build Tool |
-| react-hot-toast | Notifications |
+## 🎯 Future Improvements
 
-## 📄 License
+- User Authentication
+- Cloud Storage
+- Markdown Support
+- Syntax Highlighting
+- Categories & Tags
+- Export as PDF
+- AI-powered Code Explanation
 
-MIT
+---
+
+## 👨‍💻 Author
+
+**Dev Jaiswal**
+
+- GitHub: https://github.com/Dev-Jaiswal06
+
+---
+
+## ⭐ Support
+
+If you like this project, don't forget to **⭐ Star** the repository!
